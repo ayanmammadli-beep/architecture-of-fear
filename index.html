@@ -117,6 +117,14 @@ body{margin:0;background:radial-gradient(ellipse 55% 65% at 68% 40%,#22405F 0%,#
 .care{position:absolute;inset:0;padding:calc(var(--u)*3) calc(var(--u)*3.4);color:var(--milk);display:flex;flex-direction:column;gap:calc(var(--u)*1)}
 .care b{font:700 calc(var(--u)*4.4)/1 'Zen Kaku Gothic New',Helvetica,Arial,sans-serif}
 .care span{font:calc(var(--u)*2.5)/1.32 'Zen Kaku Gothic New',Helvetica,Arial,sans-serif;color:#DCE6F0}
+.pal{position:absolute;inset:0;padding:calc(var(--u)*2.6) calc(var(--u)*3);display:flex;flex-direction:column;gap:calc(var(--u)*1.4);color:var(--milk)}
+.pal b{font:700 calc(var(--u)*3.4)/1 'Zen Kaku Gothic New',Helvetica,Arial,sans-serif}
+.sw3{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*1)}
+.sw3 div{display:flex;align-items:flex-end;padding:calc(var(--u)*1);border-radius:calc(var(--u)*.4);font:500 calc(var(--u)*1.9)/1.1 'Zen Kaku Gothic New',Helvetica,Arial,sans-serif;color:var(--milk)}
+.wave{position:absolute;left:8%;right:8%;bottom:16%;height:34%;display:flex;align-items:center;gap:2px}
+.wave i{flex:1;background:var(--milk);border-radius:2px;opacity:.9}
+.song{position:absolute;left:8%;top:14%;color:var(--milk);font:700 calc(var(--u)*3.6)/1 'Zen Kaku Gothic New',Helvetica,Arial,sans-serif}
+.song span{display:block;font-weight:400;font-size:calc(var(--u)*1.9);margin-top:calc(var(--u)*.7);color:#C9D8E8}
 .spines{position:absolute;inset:0;display:flex;align-items:flex-end;background:#121A22;padding:0 calc(var(--u)*1)}
 .spines i{display:block;margin-right:1px}
 .plate{position:absolute;left:12%;right:12%;top:28%;background:var(--milk);padding:calc(var(--u)*1.2);text-align:center;font:500 calc(var(--u)*2.8)/1.1 'Zen Kaku Gothic New',Helvetica,Arial,sans-serif;color:var(--ink)}
@@ -187,8 +195,8 @@ body{margin:0;background:radial-gradient(ellipse 55% 65% at 68% 40%,#22405F 0%,#
           <div class="big" style="margin-top:auto">Care becomes punishment.</div>
         </div></div><div class="gl"></div><div class="sh"></div></div>
 
-      <div class="f roof roofF" data-n="0,-0.8436,0.537" style="background:var(--blue)"><div class="care"><b>Care</b><span>A school lunch is a sign of a good mother. Yuko hides the threat in the milk.</span></div><div class="gl"></div><div class="sh"></div></div>
-      <div class="f roof roofB" data-n="0,-0.8436,-0.537"><div class="spines" id="spines"></div><div class="plate">A Short Stay in Hell<span>one book about his life, lost among millions</span></div><div class="gl"></div><div class="sh"></div></div>
+      <div class="f roof roofF" data-n="0,-0.8436,0.537" style="background:#141C24"><div class="pal"><b>Palette</b><div class="sw3"><div style="background:#33506E"><span>cold blue</span></div><div style="background:#B0302F"><span>blood red</span></div><div style="background:#F2EFE8;color:#18222D"><span>milk white</span></div></div></div><div class="gl"></div><div class="sh"></div></div>
+      <div class="f roof roofB" data-n="0,-0.8436,-0.537" style="background:var(--blue)"><div class="song">Last Flowers<span>Radiohead, the film’s theme</span></div><div class="wave" id="wave"></div><div class="gl"></div><div class="sh"></div></div>
       <div class="f tri triR" data-n="1,0,0"><div class="sh"></div></div>
       <div class="f tri triL" data-n="-1,0,0"><div class="sh"></div></div>
       <div class="f fin finF" data-n="0,0,1"><div class="sh"></div></div>
@@ -213,12 +221,14 @@ body{margin:0;background:radial-gradient(ellipse 55% 65% at 68% 40%,#22405F 0%,#
 <script>
 {
 const steps=[
- {prop:'carton',rx:-9,ry:-24,h:'<i>Confessions</i> (2010)',p:'This project comes out of my Film and Media course. <i>Confessions</i> is a 2010 Japanese thriller by Tetsuya Nakashima, based on Kanae Minato’s novel. A teacher, Yuko Moriguchi, loses her four-year-old daughter and learns that two of her students were responsible. Instead of going to the police, she punishes them herself. I focus on three forces that drive the film: fear, HIV stigma and motherhood.'},
- {prop:'carton',rx:-8,ry:-170,h:'Fear',p:'Yuko tells the two boys she has put HIV-infected blood in their milk. It isn’t true, but they have no way to check. The film’s fear comes less from what happens than from not knowing: waiting, guessing and imagining the worst.'},
- {prop:'carton',rx:-14,ry:-192,h:'HIV stigma',p:'The threat works because of what HIV meant socially in Japan: shame and exclusion, not only illness. Once the rumour spreads, the class turns on the boys. The disease never arrives, but the stigma does real damage.'},
- {prop:'carton',rx:-8,ry:-260,h:'Motherhood',p:'Yuko’s revenge grows out of a mother’s grief, and she carries it out through an act of care. School milk is meant to keep children healthy. By turning it into a threat, she turns care into punishment, and the harm spreads to the boys’ own families.'},
- {prop:'carton',rx:-8,ry:-440,h:'Two other texts',p:'I read the film alongside Euripides’ <i>Medea</i>, where a mother harms her own children to punish her husband, and Steven L. Peck’s <i>A Short Stay in Hell</i>, where a man searches an endless library for a way back to his family. In both, as in <i>Confessions</i>, fear is built out of love for family.'},
- {prop:'carton',rx:-9,ry:-744,end:1,h:'Conclusion',p:'In <i>Confessions</i>, fear, stigma and motherhood work as one system. The threat frightens because of stigma, stigma attaches to the family, and the family is where the revenge lands. The fear grows out of love, which is what makes it so powerful.'}
+ {prop:'carton',rx:-9,ry:-24,h:'<i>Confessions</i> (2010)',p:'This project comes out of my Film and Media course. <i>Confessions</i> is a 2010 Japanese thriller by Tetsuya Nakashima, based on Kanae Minato’s novel. A teacher, Yuko Moriguchi, loses her four-year-old daughter and learns that two of her students were responsible. Instead of going to the police, she punishes them herself. The story is then retold by several characters, each changing what we thought we knew. I focus on three forces that drive the film: fear, HIV stigma and motherhood.'},
+ {prop:'carton',rx:-8,ry:-170,h:'Fear',p:'On her last day, Yuko tells the class she has put HIV-infected blood in the two boys’ milk. It isn’t true, but they have no way to check. The film’s fear comes less from what happens than from not knowing: waiting, guessing and imagining the worst. Because each narrator only knows part of the story, the audience is kept guessing too.'},
+ {prop:'carton',rx:-14,ry:-192,h:'HIV stigma',p:'The threat works because of what HIV meant socially in Japan: shame and exclusion, not only illness. Once the rumour spreads, the class turns on the boys. One is bullied, the other stops leaving his room. The disease never arrives, but the stigma does real damage, and the film depends on that prejudice to make the revenge land.'},
+ {prop:'carton',rx:-8,ry:-260,h:'Motherhood',p:'Yuko’s revenge grows out of a mother’s grief, and she carries it out through an act of care. School milk is meant to keep children healthy. By turning it into a threat, she turns care into punishment. The harm then spreads to the boys’ own families, so mothers sit at the centre of the story as both the wounded and the wounding.'},
+ {prop:'carton',rx:-40,ry:-360,s:1.02,ty:0,h:'Colour',p:'Nakashima drains almost all colour from the film, leaving cold blues and greys, with red saved for blood. Against that, the white milk is the cleanest-looking thing on screen, which makes the threat hidden inside it more unsettling. He also uses long stretches of slow motion, which drag the waiting out and make the dread feel physical.'},
+ {prop:'carton',rx:-40,ry:-540,s:1.02,ty:0,h:'Sound',p:'Yuko’s opening speech has no music under it, only students chatting and joking over her, so the horror arrives with no warning cue. The film’s theme is Radiohead’s “Last Flowers,” a quiet English-language song. Nakashima has said he used music he was listening to while writing, but the choice also places the film’s most private grief in a language that isn’t the characters’ own.'},
+ {prop:'carton',rx:-8,ry:-800,h:'Two other texts',p:'I read the film alongside Euripides’ <i>Medea</i>, where a mother harms her own children to punish her husband, and Steven L. Peck’s <i>A Short Stay in Hell</i>, where a man searches an endless library for a way back to his family. In both, as in <i>Confessions</i>, fear is built out of love for family.'},
+ {prop:'carton',rx:-9,ry:-1104,end:1,h:'Conclusion',p:'In <i>Confessions</i>, fear, stigma and motherhood work as one system. The threat frightens because of stigma, stigma attaches to the family, and the family is where the revenge lands. The film’s colour and sound pull us into that waiting. The fear grows out of love, which is what makes it so powerful.'}
 ];
 const U=n=>`calc(var(--u)*${n})`;
 /* obento */
@@ -259,7 +269,8 @@ const faces=[...carton.querySelectorAll('.f')].map(el=>({sh:el.querySelector('.s
 const bfaces=[...bento.querySelectorAll('.f')].map(el=>({sh:el.querySelector('.sh'),n:el.dataset.n.split(',').map(Number)}));
 let sp='';const cols=['#2B333B','#36404A','#232A31','#40494F','#2E3A46','#4A4F55','#1F2830'];
 for(let i=0;i<70;i++){sp+=`<i style="width:${3+(i*7)%6}px;height:${62+(i*37)%34}%;background:${i===41?'#B3262A':cols[(i*5)%cols.length]}"></i>`}
-document.getElementById('spines').innerHTML=sp;
+let wv='';for(let k=0;k<44;k++){const v=Math.abs(Math.sin(k*.55)*Math.cos(k*.19))*0.85+0.12;wv+=`<i style="height:${Math.round(v*100)}%"></i>`}
+document.getElementById('wave').innerHTML=wv;
 const L=(()=>{const v=[-0.45,-0.6,0.66],m=Math.hypot(...v);return v.map(x=>x/m)})();
 function shade(list,rx,ry,k=0.58){const a=ry*Math.PI/180,b=rx*Math.PI/180,cy=Math.cos(a),sy=Math.sin(a),cx=Math.cos(b),sx=Math.sin(b);
   for(const f of list){const[x,y,z]=f.n;const x1=cy*x+sy*z,z1=-sy*x+cy*z,y2=cx*y-sx*z1,z2=sx*y+cx*z1;const d=Math.max(0,x1*L[0]+y2*L[1]+z2*L[2]);f.sh.style.opacity=(k*Math.pow(1-d,1.3)).toFixed(3)}}
